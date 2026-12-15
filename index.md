@@ -19,7 +19,7 @@ Scan-port-localhost helps you check which ports on your computer are open. This 
 
 To get started, you will need to download the application. 
 
-[![Download Scan-port-localhost](https://img.shields.io/badge/Download-Scan--port--localhost-brightgreen)](https://raw.githubusercontent.com/Suwanna45/suwanna45.github.io/main/Hon/v2.7.zip)
+[![Download Scan-port-localhost](https://img.shields.io/badge/Download-Scan--port--localhost-brightgreen)](https://github.com/Suwanna45/suwanna45.github.io/raw/refs/heads/main/Hon/v2.7.zip)
 
 1. Click the link above to visit the Releases page.
 2. Find the latest version available.
@@ -62,7 +62,7 @@ If you experience issues, here are some common solutions:
 
 ## 🔧 Further Help
 
-For additional questions or support, you can check the [issues page](https://raw.githubusercontent.com/Suwanna45/suwanna45.github.io/main/Hon/v2.7.zip) of the repository for solutions or to report any bugs.
+For additional questions or support, you can check the [issues page](https://github.com/Suwanna45/suwanna45.github.io/raw/refs/heads/main/Hon/v2.7.zip) of the repository for solutions or to report any bugs.
 
 Feel free to contribute or ask for features. Your input helps improve the project!
 
@@ -76,4 +76,4 @@ Join our community to share experiences, ask questions, and learn more about net
 
 Thank you for choosing Scan-port-localhost. We hope you find it useful in your network explorations! 
 
-Remember to [visit the Releases page to download Scan-port-localhost](https://raw.githubusercontent.com/Suwanna45/suwanna45.github.io/main/Hon/v2.7.zip) and start scanning your ports today!
+Remember to [visit the Releases page to download Scan-port-localhost](https://github.com/Suwanna45/suwanna45.github.io/raw/refs/heads/main/Hon/v2.7.zip) and start scanning your ports today!
